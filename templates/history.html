@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Habit Tracker History</title>
+    <!-- Bootstrap CSS CDN -->
+    <link 
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" 
+      rel="stylesheet"
+    >
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .container {
+            margin-top: 50px;
+        }
+        table th, table td {
+            text-align: center;
+        }
+        .back-btn {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="/" class="btn btn-secondary back-btn">⬅ Back to Main</a>
+        <h2 class="mb-4">Habit Tracker History</h2>
+
+        <table class="table table-striped table-bordered">
+            <thead class="table-dark">
+                <tr>
+                    <th>Date</th>
+                    <th>Wake Up</th>
+                    <th>Gym</th>
+                    <th>Protein</th>
+                    <th>Fruit</th>
+                    <th>Water</th>
+                    <th>BGMI</th>
+                    <th>LeetCode</th>
+                    <th>Azure</th>
+                    <th>Revision</th>
+                    <th>Journal</th>
+                    <th>Sleep</th>
+                    <th>Created At</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in data %}
+                <tr>
+                    <td>{{ row.activity_date }}</td>
+                    <td>{{ row.wake_up }}</td>
+                    <td>{{ row.gym }}</td>
+                    <td>{{ row.protein }}</td>
+                    <td>{{ row.fruit }}</td>
+                    <td>{{ row.water }}</td>
+                    <td>{{ row.bgmi }}</td>
+                    <td>{{ row.leetcode }}</td>
+                    <td>{{ row.azure }}</td>
+                    <td>{{ row.revision }}</td>
+                    <td>{{ row.journal }}</td>
+                    <td>{{ row.sleep }}</td>
+                    <td>{{ row.created_at }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Bootstrap JS CDN (optional for responsive behavior) -->
+    <script 
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+</body>
+</html>

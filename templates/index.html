@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html>
 <head>
     <title>Habit Tracker</title>
@@ -24,6 +24,44 @@
 <button type="submit">Save Today</button>
 
 </form>
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h1>Habit Tracker</h1>
+    <div class="date">{{ today }}</div>
+
+    <p>You have added <b>{{ today_count }}</b> entries today ✅</p>
+
+    <form method="POST" action="/add">
+
+        <div class="habit"><input type="checkbox" name="wake_up" value="1"> Wake up on time</div>
+        <div class="habit"><input type="checkbox" name="gym" value="1"> Gym</div>
+        <div class="habit"><input type="checkbox" name="protein" value="1"> Protein</div>
+        <div class="habit"><input type="checkbox" name="fruit" value="1"> Fruit</div>
+        <div class="habit"><input type="checkbox" name="water" value="1"> Water</div>
+        <div class="habit"><input type="checkbox" name="bgmi" value="1"> BGMI</div>
+        <div class="habit"><input type="checkbox" name="leetcode" value="1"> LeetCode</div>
+        <div class="habit"><input type="checkbox" name="azure" value="1"> Azure</div>
+        <div class="habit"><input type="checkbox" name="revision" value="1"> Revision</div>
+        <div class="habit"><input type="checkbox" name="journal" value="1"> Journal</div>
+        <div class="habit"><input type="checkbox" name="sleep" value="1"> Sleep on time</div>
+
+        <button type="submit">Save Today</button>
+    
+    </form>
+    <a href="/history">
+    <button type="button">📊 View History</button>
+    </a>
+</div>
 
 </body>
 </html>
