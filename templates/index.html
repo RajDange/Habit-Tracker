@@ -4,7 +4,26 @@
     <title>Habit Tracker</title>
 </head>
 <body>
-    <h1>Habit Tracker</h1>
-    <p>Day 2 – Flask app is running 🚀</p>
+
+<h1>Habit Tracker – {{ today }}</h1>
+
+<form method="POST" action="/add">
+
+<label><input type="checkbox" name="wake_up" value="1"> Wake up on time</label><br>
+<label><input type="checkbox" name="gym" value="1"> Gym</label><br>
+<label><input type="checkbox" name="protein" value="1"> Protein</label><br>
+<label><input type="checkbox" name="fruit" value="1"> Fruit</label><br>
+<label><input type="checkbox" name="water" value="1"> Water</label><br>
+<label><input type="checkbox" name="bgmi" value="1"> BGMI</label><br>
+<label><input type="checkbox" name="leetcode" value="1"> LeetCode</label><br>
+<label><input type="checkbox" name="azure" value="1"> Azure</label><br>
+<label><input type="checkbox" name="revision" value="1"> Revision</label><br>
+<label><input type="checkbox" name="journal" value="1"> Journal</label><br>
+<label><input type="checkbox" name="sleep" value="1"> Sleep on time</label><br><br>
+
+<button type="submit">Save Today</button>
+
+</form>
+
 </body>
 </html>

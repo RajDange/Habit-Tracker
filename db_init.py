@@ -4,21 +4,22 @@ conn = sqlite3.connect("tracker.db")
 cur = conn.cursor()
 
 cur.execute("""
-CREATE TABLE IF NOT EXISTS daily_tracker (
+CREATE TABLE daily_tracker (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    activity_date DATE UNIQUE,
 
-    wake_up INTEGER,
-    gym INTEGER,
-    protein INTEGER,
-    fruit INTEGER,
-    water INTEGER,
-    bgmi INTEGER,
-    leetcode INTEGER,
-    azure INTEGER,
-    revision INTEGER,
-    journal INTEGER,
-    sleep INTEGER,
+    activity_date DATE NOT NULL,
+
+    wake_up TEXT,
+    gym TEXT,
+    protein TEXT,
+    fruit TEXT,
+    water TEXT,
+    bgmi TEXT,
+    leetcode TEXT,
+    azure TEXT,
+    revision TEXT,
+    journal TEXT,
+    sleep TEXT,
 
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
@@ -27,4 +28,4 @@ CREATE TABLE IF NOT EXISTS daily_tracker (
 conn.commit()
 conn.close()
 
-print("✅ Database and table created successfully")
+print("✅ Fresh database created successfully")
